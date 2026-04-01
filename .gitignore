@@ -1,0 +1,9 @@
+# 忽略下载的数据集
+data/
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+# 忽略 VS Code 配置
+.vscode/
+# 忽略生成的对比图（可选，如果你想展示可以不忽略）
+# result_comparison.png
